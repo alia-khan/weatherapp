@@ -1,0 +1,6 @@
+{
+  "name": "SkyCast",
+  "description": "A clean two-screen Android weather app with live city search and SQLite-backed offline weather details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

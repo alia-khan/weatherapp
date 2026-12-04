@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">SkyCast</string>
+    <string name="search_screen_title">SkyCast</string>
+    <string name="search_screen_subtitle">Search any city worldwide for live conditions &amp; forecasts</string>
+    <string name="search_hint">Search city (e.g. Tokyo, London, Cairo)…</string>
+    <string name="search_button_desc">Search city weather</string>
+    <string name="clear_search_desc">Clear search query</string>
+    <string name="saved_cities_header">Saved in SQLite</string>
+    <string name="search_results_header">Matching Cities</string>
+    <string name="popular_cities_header">Quick Explore</string>
+    <string name="empty_saved_title">No Cities Saved Yet</string>
+    <string name="empty_saved_subtitle">Search for any city above or tap a quick destination to view live weather and store it in SQLite.</string>
+    <string name="delete_city_desc">Remove saved city</string>
+    <string name="back_button_desc">Navigate back</string>
+    <string name="refresh_button_desc">Refresh weather data</string>
+    <string name="unit_toggle_desc">Toggle Celsius and Fahrenheit</string>
+    <string name="hourly_forecast_title">24-Hour Outlook</string>
+    <string name="daily_forecast_title">7-Day Forecast</string>
+    <string name="weather_details_title">Atmospheric Details</string>
+    <string name="feels_like_label">Feels like</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="wind_label">Wind</string>
+    <string name="uv_index_label">UV Index</string>
+    <string name="pressure_label">Pressure</string>
+    <string name="cloud_cover_label">Cloud Cover</string>
+    <string name="sun_cycle_label">Sun Cycle</string>
+    <string name="offline_cached_badge">Cached in SQLite</string>
+</resources>
